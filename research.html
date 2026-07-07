@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research — Jenna Kraemer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">Jenna Kraemer</a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-collapsible">
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="outreach.html">Outreach</a></li>
+      </ul>
+      <div class="nav-sep"></div>
+      <div class="nav-social">
+        <a href="https://github.com/[your-github]" target="_blank" rel="noopener" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+        <a href="mailto:jkraeme@ncsu.edu" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/[your-linkedin]" target="_blank" rel="noopener" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="https://[your-lab-url]" target="_blank" rel="noopener" title="Lab Website">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="container">
+
+    <div class="page-header">
+      <span class="label">Work</span>
+      <h1>Research</h1>
+      <p>My research investigates microbial threats in tidal floodwaters — characterizing how flooding events mobilize fecal bacteria and antimicrobial resistance genes and what this means for coastal public health. I combine field sampling, molecular methods, and bioinformatics to answer these questions.</p>
+    </div>
+
+    <!-- PROJECT 1 -->
+    <section>
+      <span class="label">Current Project</span>
+      <div class="card-grid">
+        <div class="card">
+          <span class="card-tag">Environmental Microbiology · Water Quality</span>
+          <h3>Microbial Threats in Tidal Floodwaters</h3>
+          <p>Tidal flooding driven by sea-level rise increasingly inundates coastal communities, but the microbial risks it poses are poorly understood. My dissertation characterizes the pathways, persistence, and public health implications of fecal bacteria and antimicrobial resistance genes transported by tidal floodwaters in Carolina Beach, NC. I process floodwater samples using filtration, IDEXX, qPCR, ddPCR, and Oxford Nanopore MinION sequencing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT 2 -->
+    <section>
+      <span class="label">Project</span>
+      <div class="card-grid">
+        <div class="card">
+          <span class="card-tag">Method Development · Antimicrobial Resistance</span>
+          <h3>Digital Droplet PCR for Microbial Source Tracking</h3>
+          <p>Accurately attributing fecal contamination to its source is essential for targeted public health responses. I developed and optimized three ddPCR-based microbial source tracking assays and a culture-based approach for detecting antibiotic resistance genes in environmental water samples, improving both detection efficiency and accuracy. This work was supported by a $10,000 grant from the NCSU One Health Academy.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT 3 -->
+    <section>
+      <span class="label">Project</span>
+      <div class="card-grid">
+        <div class="card">
+          <span class="card-tag">Bioinformatics · Data Science</span>
+          <h3>Python Pipelines for Environmental Microbiology</h3>
+          <p>Large-scale environmental sequencing datasets require robust, reproducible analysis workflows. I developed Python pipelines for processing microbial source tracking data, standardizing analysis across sample batches and improving lab efficiency. Tools used include pandas, numpy, and seaborn for data wrangling and visualization.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHODS / TOOLS -->
+    <section>
+      <span class="label">Approaches</span>
+      <h2 style="margin-bottom: 1.25rem;">Methods &amp; Tools</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.4rem;">
+        <span class="tag">Oxford Nanopore MinION</span>
+        <span class="tag">Illumina MiSeq</span>
+        <span class="tag">ddPCR</span>
+        <span class="tag">qPCR</span>
+        <span class="tag">16S rRNA Sequencing</span>
+        <span class="tag">Metagenomics</span>
+        <span class="tag">IDEXX Colilert</span>
+        <span class="tag">DNA Extraction</span>
+        <span class="tag">Library Preparation</span>
+        <span class="tag">Python</span>
+        <span class="tag">R</span>
+        <span class="tag">Field Sampling</span>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 Jenna Kraemer &mdash; Built with plain HTML &amp; CSS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
